@@ -1,0 +1,10 @@
+W001|012-3456789|warehouse1@gmail.com|setapak
+W002|012-49284829|warehouse2@gmail.com|Wangsa Maju
+W003|012-4828402|warehouse3@gmail.com|Taman Melati
+W004|012-9302847|warehouse4@gmai.com|Gombak
+W005|010-2029204|warehouse@gmail.com|Sri Rampai
+W006|016-2029204|warehouse6@gmail.com|Sri Rampai
+W007|017-9302847|warehouse7@gmai.com|Gombak
+W010|012-6709876|warehouse10@gmail.com|Setia Alam
+W011|013-0483748|warehouse11@gmail.com|Subang Jaya
+W012|017-4049385|warehouse10@gmail.com|setia Alam

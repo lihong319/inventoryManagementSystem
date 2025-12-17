@@ -1,0 +1,12 @@
+S001|Maria|0121472589|Johor
+S002|Ailing|0131472589|Perak
+S003|Meimei|0142584561|Perlis
+S004|Ali|0112583698|Melaka
+S005|Ahmad|0103698740|KualaLumpur
+S006|UncleRoger|0151472589|Penang
+S007|ZiJia|0163697854|ShahAlam
+S008|Johnson|0172583698|Setapak
+S009|John|0182587896|Tangkak
+S010|Curry|0191236547|Terengganu
+
+

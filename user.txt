@@ -1,0 +1,4 @@
+kaijet|kaijet33|manager|M001|Ng Kai Jet|0143370328|jetkaing@gmail.com|5000
+james|james11|admin|A001|Lebron James|0123456789|james@hmail.com.com|123
+lihong|abc123|manager|M002|Li Hong|0123456788|lihong@gmail.com|12300
+joel|joel123|manager|M003|Joel Tan|0198273537|joel123@gmail.com|12311

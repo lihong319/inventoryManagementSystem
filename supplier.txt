@@ -1,0 +1,9 @@
+S001|Ailing|+601525836987|ailing1@gmail.com|taman rumput1,johor,84800
+S002|curry|+601525836987|curry@gmail.com|taman rumput2,tangkak,84800
+S003|Ali|+60125836989|ali@gmail.com|taman rumput,Melaka,43200
+S004|Ahmad|+60103698740|ahmad@gmail.com|taman rumput,Kuala Lumpur,50300
+S005|UncleRoger|+601514725899|uncleroger@gmail.com|taman rumput,Penang,43000
+S006|ZiJia|+60163697854|zijia@gmail.com|taman bunga,Tangkak,84800
+S007|yin|+601525836987|yin@gmail.com|23132,johor,84800
+S008|Johnson|+60172583698|johnson@gmail.com|taman emas,Kedah,12365
+S009|John|+60182587896|john@gmail.com|taman coco,Johor,12358
